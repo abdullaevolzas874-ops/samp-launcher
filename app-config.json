@@ -1,0 +1,11 @@
+{
+  "servers": [
+    {
+      "name": "RAZE RP",
+      "ip": "80.242.59.112",
+      "port": 5237
+    }
+  ],
+  "version": "16.72.14524",
+  "update_url": "https://game.maze-host.ru/launcher/"
+}
